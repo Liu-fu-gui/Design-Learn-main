@@ -1,0 +1,22 @@
+{
+  "name": "design-learn-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Design-Learn server skeleton for REST/WS/MCP routes",
+  "main": "src/server.js",
+  "bin": {
+    "design-learn-server": "src/cli.js",
+    "design-learn-mcp": "src/cli.js",
+    "design-learn-stdio": "src/stdio.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "better-sqlite3": "^11.10.0",
+    "playwright": "^1.57.0",
+    "zod": "^3.24.1"
+  }
+}
